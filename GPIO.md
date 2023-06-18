@@ -11,7 +11,7 @@ GPIOs cacn be configured as input and ouput using configuration register. In gen
 ![image](https://github.com/msswamy11/system/assets/26703545/498dcfbd-c426-4a7f-b699-7b2983a96856)
    * If input 0, output is 0. 
    * If input 1, output is 1. 
-  1. Open drain: Only NMOS transistor present. 
+  1. Open drain: Only NMOS transistor present.
 ![image](https://github.com/msswamy11/system/assets/26703545/6ca32250-c514-4579-a104-eb40ea9c2696)
    * If input is 0, output is 0. 
    * If input is 1, output is Floating. (Not useful)
