@@ -8,6 +8,7 @@ GPIOs cacn be configured as input and ouput using configuration register. In gen
 
 ### Output mode:
   1. Push-pull: Both PMOS and NMOS transistors are present.
+![image](https://github.com/msswamy11/system/assets/26703545/498dcfbd-c426-4a7f-b699-7b2983a96856)
    * If input 0, output is 0. 
    * If input 1, output is 1. 
   1. Open drain: Only NMOS transistor present. 
