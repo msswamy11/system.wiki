@@ -16,4 +16,4 @@ In 1 sec how many cycles it can complete = 1sec/20ns = 50000000 cycles.
 32+8n = 50000000.
 n = (50000000 - 32 ) / 8.
 n = 6249996.
-[^1]:n = 6.25 M bytes per second.
+[^1]:  n = 6.25 M bytes per second.
