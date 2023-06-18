@@ -16,5 +16,6 @@ GPIOs cacn be configured as input and ouput using configuration register. In gen
    * If input is 0, output is 0. 
    * If input is 1, output is Floating. (Not useful)
   1. Open drain with pull up(Internal/External).
+![image](https://github.com/msswamy11/system/assets/26703545/562e6e03-f6c7-4ded-a8e2-38f8094f8d20)
    * I/P 0 -> O/P 0 
    * I/P 1 -> O/P 1 
