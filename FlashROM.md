@@ -11,9 +11,9 @@ SPI ROM Read operation time calculation:
 8+24+n*8 = 32+n8 = 8(4+n)
 ![image](https://github.com/msswamy11/system/assets/26703545/9448c05d-f14e-459b-b5ad-7df7e6850726)
 
-For SPI with 50MHZ - 1 clock cycle time 1/50MHZ = 20ns.
-In 1 sec how many cycles it can complete = 1sec/20ns = 50000000 cycles.
-32+8n = 50000000.
-n = (50000000 - 32 ) / 8.
-n = 6249996.<br />
+For SPI with 50MHZ - 1 clock cycle time 1/50MHZ = 20ns. <br />
+In 1 sec how many cycles it can complete = 1sec/20ns = 50000000 cycles. <br />
+32+8n = 50000000. <br />
+n = (50000000 - 32 ) / 8. <br />
+n = 6249996. <br />
 n = 6.25 M bytes per second.
