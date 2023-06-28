@@ -5,5 +5,5 @@ Secondary memory<br />
 Hard disk, SSD, etc.,<br />
 
 
-Static memories are suitable for cache.<bwr />
+Static memories are suitable for cache.<br />
 Dynamic memories are for RAM.<br />
