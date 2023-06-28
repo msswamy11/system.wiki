@@ -1,9 +1,9 @@
-There are primary and secondary memories<b />
-Primary memory<b />
-RAM, ROM, Cache, etc.,<b />
-Secondary memory<b />
-Hard disk, SSD, etc.,<b />
+There are primary and secondary memories<br />
+Primary memory<br />
+RAM, ROM, Cache, etc.,<br />
+Secondary memory<br />
+Hard disk, SSD, etc.,<br />
 
 
-Static memories are suitable for cache.<b />
-Dynamic memories are for RAM.<b />
+Static memories are suitable for cache.<bwr />
+Dynamic memories are for RAM.<br />
