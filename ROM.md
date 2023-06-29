@@ -1,10 +1,12 @@
 Reference:
 
 # NAND SPI ROM:
+* Memory accessing in Page wise
 
 # NOR SPI ROM:
-*    NOR SPI ROM has similar accessing mechanism as RAM.
-*    Capability to execute code in place(XIP), without moving to RAM.
+* NOR SPI ROM has similar accessing mechanism as RAM.
+* Capability to execute code in place(XIP), without moving to RAM.
+* Memory accessing in Byte wise
 
 SPI ROM Read operation time calculation: <br />
 __| <- 8 Clock cycles for command -> | <- 3 Bytes address (24 clock cycles) -> | <- n bytes of data read (n*8) -> |_ <br />
