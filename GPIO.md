@@ -1,5 +1,5 @@
 Reference:  <br />
-  https://www.youtube.com/watch?v=IjKDKGqCm_4
+  https://www.youtube.com/watch?v=IjKDKGqCm_4   <br />
   https://embeddedartistry.com/blog/2018/06/04/demystifying-microcontroller-gpio-settings/
 
 GPIOs can be configured as input and output using configuration register. In general by default all GPIOs configured as input. <br />
