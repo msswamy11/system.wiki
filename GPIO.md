@@ -28,6 +28,6 @@ GPIOs can be configured as input and output using configuration register. In gen
    * I/P 1 -> O/P 1 
 
 
-**GPIO Speed:** How fast raise and fall of signal
-**GPIO High Drive:** Current on GPIO pin
+**GPIO Speed:** How fast raise and fall of signal <br />
+**GPIO High Drive:** Current on GPIO pin <br />
 
