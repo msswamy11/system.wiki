@@ -7,6 +7,7 @@ GPIOs can be configured as input and output using configuration register. In gen
   If left unconnected, act as floating hence high impedance mode. Power leakage from Vcc to GND and wastage of power. <br />
 
 ### Output mode:
+
 **Push-pull:** Both PMOS and NMOS transistors are present.
 
 ![image](https://github.com/msswamy11/system/assets/26703545/498dcfbd-c426-4a7f-b699-7b2983a96856)
