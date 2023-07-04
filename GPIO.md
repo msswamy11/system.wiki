@@ -1,5 +1,6 @@
 Reference:  <br />
   https://www.youtube.com/watch?v=IjKDKGqCm_4
+  https://embeddedartistry.com/blog/2018/06/04/demystifying-microcontroller-gpio-settings/
 
 GPIOs can be configured as input and output using configuration register. In general by default all GPIOs configured as input. <br />
 
@@ -25,3 +26,8 @@ GPIOs can be configured as input and output using configuration register. In gen
 ![image](https://github.com/msswamy11/system/assets/26703545/562e6e03-f6c7-4ded-a8e2-38f8094f8d20)
    * I/P 0 -> O/P 0 
    * I/P 1 -> O/P 1 
+
+
+**GPIO Speed:** How fast raise and fall of signal
+**GPIO High Drive:** Current on GPIO pin
+
